@@ -1,0 +1,90 @@
+body {
+    background: linear-gradient(to right, #222630, #2a2f3a, #5e6c7c);
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    color: #fff;
+    letter-spacing: 0.5px;
+    margin: 0;
+    padding: 0;
+    height: 100%;
+
+}
+a {
+    color: antiquewhite;  
+}
+
+
+p {
+   font-size: large;
+}
+
+nav {
+
+   margin-right: 5%;
+   text-align: justify;
+   padding: 30px;
+   margin-right: 10%;
+   margin-left: 10%;;
+}
+
+.header {
+    margin-left: auto;
+    margin-right: auto;
+    background-image: url('DS BANNER.jpg');
+  background-repeat: no-repeat; 
+  background-size: cover;
+  background-position: center;
+  height: 400px; 
+  display: flex; 
+  align-items: center;
+  justify-content: center;
+}
+
+header {
+    text-align: center;
+    letter-spacing: 0.5px;
+    font-size: 18pt;
+    font-weight: bolder;
+    line-height: 1;
+    margin-right: 5%;
+  
+}
+
+article {
+  
+   margin-right: 10%;
+   margin-left: 10%;
+   text-align: justify;
+   padding: 50px;
+   
+}
+
+aside {
+    border: 2px solid;
+   line-height: 1.5;
+   text-align: left;
+   margin-right: 10%;
+   padding: 5%;
+   
+}
+
+.side {
+    display: flex;
+    justify-content: flex-end;
+    
+}
+
+section {
+  
+   margin-right: 5%;
+   text-align: justify;
+   padding: 0;
+   
+}
+
+footer {
+
+   margin-right: 5%;
+   text-align: justify;
+   padding: 30px;
+   margin-bottom: 50px;
+}
